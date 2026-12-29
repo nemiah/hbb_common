@@ -114,7 +114,7 @@ const CHARS: &[char] = &[
 ];
 
 pub const RENDEZVOUS_SERVERS: &[&str] = &["rustdesk.open3a.de"];
-pub const RS_PUB_KEY: &str = "UJaoy3aOjUKbaZM9SKNRYt+5TaWAhFyXZAhYFl+zrE8=";
+pub const RS_PUB_KEY: &str = "RPtmqkzTtQecVeeB7w8HmLowy42pMmhxyyOQIshfk00=";
 
 pub const RENDEZVOUS_PORT: i32 = 21116;
 pub const RELAY_PORT: i32 = 21117;
